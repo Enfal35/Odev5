@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AskerDagitim", "AskerDagitim\AskerDagitim.csproj", "{50FEBC40-F59B-4CEE-9651-05017C57D2D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Satranc", "Satranc\Satranc.csproj", "{777B0994-A9CC-4B5A-9E92-C932A7BB1CCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{50FEBC40-F59B-4CEE-9651-05017C57D2D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50FEBC40-F59B-4CEE-9651-05017C57D2D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50FEBC40-F59B-4CEE-9651-05017C57D2D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50FEBC40-F59B-4CEE-9651-05017C57D2D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{777B0994-A9CC-4B5A-9E92-C932A7BB1CCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{777B0994-A9CC-4B5A-9E92-C932A7BB1CCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{777B0994-A9CC-4B5A-9E92-C932A7BB1CCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{777B0994-A9CC-4B5A-9E92-C932A7BB1CCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
